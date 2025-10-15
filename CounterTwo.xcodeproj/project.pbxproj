@@ -1,0 +1,606 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C768F6582E9F9F9E007524BC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6572E9F9F9E007524BC /* AppDelegate.swift */; };
+		C768F65A2E9F9F9E007524BC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6592E9F9F9E007524BC /* SceneDelegate.swift */; };
+		C768F65C2E9F9F9E007524BC /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F65B2E9F9F9E007524BC /* ViewController.swift */; };
+		C768F65F2E9F9F9E007524BC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C768F65D2E9F9F9E007524BC /* Main.storyboard */; };
+		C768F6612E9F9FA3007524BC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C768F6602E9F9FA3007524BC /* Assets.xcassets */; };
+		C768F6642E9F9FA3007524BC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C768F6622E9F9FA3007524BC /* LaunchScreen.storyboard */; };
+		C768F66F2E9F9FA3007524BC /* CounterTwoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F66E2E9F9FA3007524BC /* CounterTwoTests.swift */; };
+		C768F6792E9F9FA4007524BC /* CounterTwoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6782E9F9FA4007524BC /* CounterTwoUITests.swift */; };
+		C768F67B2E9F9FA4007524BC /* CounterTwoUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F67A2E9F9FA4007524BC /* CounterTwoUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C768F66B2E9F9FA3007524BC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C768F64C2E9F9F9E007524BC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C768F6532E9F9F9E007524BC;
+			remoteInfo = CounterTwo;
+		};
+		C768F6752E9F9FA4007524BC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C768F64C2E9F9F9E007524BC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C768F6532E9F9F9E007524BC;
+			remoteInfo = CounterTwo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C768F6542E9F9F9E007524BC /* CounterTwo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CounterTwo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C768F6572E9F9F9E007524BC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C768F6592E9F9F9E007524BC /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C768F65B2E9F9F9E007524BC /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C768F65E2E9F9F9E007524BC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C768F6602E9F9FA3007524BC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C768F6632E9F9FA3007524BC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C768F6652E9F9FA3007524BC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C768F66A2E9F9FA3007524BC /* CounterTwoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CounterTwoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C768F66E2E9F9FA3007524BC /* CounterTwoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterTwoTests.swift; sourceTree = "<group>"; };
+		C768F6742E9F9FA4007524BC /* CounterTwoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CounterTwoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C768F6782E9F9FA4007524BC /* CounterTwoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterTwoUITests.swift; sourceTree = "<group>"; };
+		C768F67A2E9F9FA4007524BC /* CounterTwoUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterTwoUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C768F6512E9F9F9E007524BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6672E9F9FA3007524BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6712E9F9FA4007524BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C768F64B2E9F9F9E007524BC = {
+			isa = PBXGroup;
+			children = (
+				C768F6562E9F9F9E007524BC /* CounterTwo */,
+				C768F66D2E9F9FA3007524BC /* CounterTwoTests */,
+				C768F6772E9F9FA4007524BC /* CounterTwoUITests */,
+				C768F6552E9F9F9E007524BC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C768F6552E9F9F9E007524BC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C768F6542E9F9F9E007524BC /* CounterTwo.app */,
+				C768F66A2E9F9FA3007524BC /* CounterTwoTests.xctest */,
+				C768F6742E9F9FA4007524BC /* CounterTwoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C768F6562E9F9F9E007524BC /* CounterTwo */ = {
+			isa = PBXGroup;
+			children = (
+				C768F6572E9F9F9E007524BC /* AppDelegate.swift */,
+				C768F6592E9F9F9E007524BC /* SceneDelegate.swift */,
+				C768F65B2E9F9F9E007524BC /* ViewController.swift */,
+				C768F65D2E9F9F9E007524BC /* Main.storyboard */,
+				C768F6602E9F9FA3007524BC /* Assets.xcassets */,
+				C768F6622E9F9FA3007524BC /* LaunchScreen.storyboard */,
+				C768F6652E9F9FA3007524BC /* Info.plist */,
+			);
+			path = CounterTwo;
+			sourceTree = "<group>";
+		};
+		C768F66D2E9F9FA3007524BC /* CounterTwoTests */ = {
+			isa = PBXGroup;
+			children = (
+				C768F66E2E9F9FA3007524BC /* CounterTwoTests.swift */,
+			);
+			path = CounterTwoTests;
+			sourceTree = "<group>";
+		};
+		C768F6772E9F9FA4007524BC /* CounterTwoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C768F6782E9F9FA4007524BC /* CounterTwoUITests.swift */,
+				C768F67A2E9F9FA4007524BC /* CounterTwoUITestsLaunchTests.swift */,
+			);
+			path = CounterTwoUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C768F6532E9F9F9E007524BC /* CounterTwo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C768F67E2E9F9FA4007524BC /* Build configuration list for PBXNativeTarget "CounterTwo" */;
+			buildPhases = (
+				C768F6502E9F9F9E007524BC /* Sources */,
+				C768F6512E9F9F9E007524BC /* Frameworks */,
+				C768F6522E9F9F9E007524BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CounterTwo;
+			productName = CounterTwo;
+			productReference = C768F6542E9F9F9E007524BC /* CounterTwo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C768F6692E9F9FA3007524BC /* CounterTwoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C768F6812E9F9FA4007524BC /* Build configuration list for PBXNativeTarget "CounterTwoTests" */;
+			buildPhases = (
+				C768F6662E9F9FA3007524BC /* Sources */,
+				C768F6672E9F9FA3007524BC /* Frameworks */,
+				C768F6682E9F9FA3007524BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C768F66C2E9F9FA3007524BC /* PBXTargetDependency */,
+			);
+			name = CounterTwoTests;
+			productName = CounterTwoTests;
+			productReference = C768F66A2E9F9FA3007524BC /* CounterTwoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C768F6732E9F9FA4007524BC /* CounterTwoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C768F6842E9F9FA4007524BC /* Build configuration list for PBXNativeTarget "CounterTwoUITests" */;
+			buildPhases = (
+				C768F6702E9F9FA4007524BC /* Sources */,
+				C768F6712E9F9FA4007524BC /* Frameworks */,
+				C768F6722E9F9FA4007524BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C768F6762E9F9FA4007524BC /* PBXTargetDependency */,
+			);
+			name = CounterTwoUITests;
+			productName = CounterTwoUITests;
+			productReference = C768F6742E9F9FA4007524BC /* CounterTwoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C768F64C2E9F9F9E007524BC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					C768F6532E9F9F9E007524BC = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					C768F6692E9F9FA3007524BC = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = C768F6532E9F9F9E007524BC;
+					};
+					C768F6732E9F9FA4007524BC = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = C768F6532E9F9F9E007524BC;
+					};
+				};
+			};
+			buildConfigurationList = C768F64F2E9F9F9E007524BC /* Build configuration list for PBXProject "CounterTwo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C768F64B2E9F9F9E007524BC;
+			productRefGroup = C768F6552E9F9F9E007524BC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C768F6532E9F9F9E007524BC /* CounterTwo */,
+				C768F6692E9F9FA3007524BC /* CounterTwoTests */,
+				C768F6732E9F9FA4007524BC /* CounterTwoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C768F6522E9F9F9E007524BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C768F6642E9F9FA3007524BC /* LaunchScreen.storyboard in Resources */,
+				C768F6612E9F9FA3007524BC /* Assets.xcassets in Resources */,
+				C768F65F2E9F9F9E007524BC /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6682E9F9FA3007524BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6722E9F9FA4007524BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C768F6502E9F9F9E007524BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C768F65C2E9F9F9E007524BC /* ViewController.swift in Sources */,
+				C768F6582E9F9F9E007524BC /* AppDelegate.swift in Sources */,
+				C768F65A2E9F9F9E007524BC /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6662E9F9FA3007524BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C768F66F2E9F9FA3007524BC /* CounterTwoTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6702E9F9FA4007524BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C768F67B2E9F9FA4007524BC /* CounterTwoUITestsLaunchTests.swift in Sources */,
+				C768F6792E9F9FA4007524BC /* CounterTwoUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C768F66C2E9F9FA3007524BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C768F6532E9F9F9E007524BC /* CounterTwo */;
+			targetProxy = C768F66B2E9F9FA3007524BC /* PBXContainerItemProxy */;
+		};
+		C768F6762E9F9FA4007524BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C768F6532E9F9F9E007524BC /* CounterTwo */;
+			targetProxy = C768F6752E9F9FA4007524BC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		C768F65D2E9F9F9E007524BC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C768F65E2E9F9F9E007524BC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C768F6622E9F9FA3007524BC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C768F6632E9F9FA3007524BC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C768F67C2E9F9FA4007524BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C768F67D2E9F9FA4007524BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C768F67F2E9F9FA4007524BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CounterTwo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = practicum.CounterTwo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C768F6802E9F9FA4007524BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CounterTwo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = practicum.CounterTwo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C768F6822E9F9FA4007524BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = practicum.CounterTwoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CounterTwo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CounterTwo";
+			};
+			name = Debug;
+		};
+		C768F6832E9F9FA4007524BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = practicum.CounterTwoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CounterTwo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CounterTwo";
+			};
+			name = Release;
+		};
+		C768F6852E9F9FA4007524BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = practicum.CounterTwoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CounterTwo;
+			};
+			name = Debug;
+		};
+		C768F6862E9F9FA4007524BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = practicum.CounterTwoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CounterTwo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C768F64F2E9F9F9E007524BC /* Build configuration list for PBXProject "CounterTwo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C768F67C2E9F9FA4007524BC /* Debug */,
+				C768F67D2E9F9FA4007524BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C768F67E2E9F9FA4007524BC /* Build configuration list for PBXNativeTarget "CounterTwo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C768F67F2E9F9FA4007524BC /* Debug */,
+				C768F6802E9F9FA4007524BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C768F6812E9F9FA4007524BC /* Build configuration list for PBXNativeTarget "CounterTwoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C768F6822E9F9FA4007524BC /* Debug */,
+				C768F6832E9F9FA4007524BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C768F6842E9F9FA4007524BC /* Build configuration list for PBXNativeTarget "CounterTwoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C768F6852E9F9FA4007524BC /* Debug */,
+				C768F6862E9F9FA4007524BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C768F64C2E9F9F9E007524BC /* Project object */;
+}
